@@ -1,0 +1,12 @@
+.DS_Store
+._*
+.env
+.env.*
+node_modules/
+*.log
+raw/
+uploads/
+*.rar
+*.zip
+*.pem
+*.key
